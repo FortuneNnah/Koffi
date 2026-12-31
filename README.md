@@ -69,8 +69,21 @@ Most of the visible content is defined directly in `src/App.jsx`:
 
 - Update `menuItems` to change menu products, prices, categories, and images.
 - Update text and links in the page sections to customize the brand story and contact details.
-- Replace images in `public/images/` and update their paths in `src/App.jsx`.
+- Replace images in `public/images/` and keep their paths in `src/App.jsx` relative to the public directory (for example, `/images/latte-art.webp`).
 - Adjust colors, typography, layouts, and animations in `src/App.css`.
+
+### Image paths
+
+Images served from `public/` must be referenced with a root-relative URL:
+
+- `/images/latte-art.webp`
+- `/images/black-coffee.webp`
+- `/images/cafe-cups.webp`
+- `/images/sunny-lattes.webp`
+- `/images/takeaway.webp`
+- `/images/two-cups.webp`
+
+Do not prefix these URLs with `public/` or `src/`.
 
 The newsletter currently validates and confirms signups in the browser only; it is not connected to an email or mailing-list service.
 
