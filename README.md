@@ -1,16 +1,83 @@
-# React + Vite
+# Koffi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Koffi is a responsive cafe landing page built with React and Vite. It presents a warm, editorial-style coffeehouse experience with an interactive menu, mobile navigation, scroll-reveal animations, a newsletter form, and visit/contact sections.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive desktop and mobile layouts
+- Category filters for coffee and house specials
+- Mobile-friendly navigation menu
+- Scroll-triggered reveal animations
+- Front-end newsletter confirmation
+- Accessible labels and semantic page structure
+- Local WebP photography and SVG branding assets
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 8
+- JavaScript (ES modules)
+- CSS
+- ESLint
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+### Install and run
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints the local development URL in the terminal, typically `http://localhost:5173`.
+
+### Available scripts
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Create an optimized production build in dist/
+npm run preview  # Preview the production build locally
+npm run lint     # Run ESLint
+```
+
+## Project structure
+
+```text
+.
+├── public/
+│   ├── images/        # Menu, story, hero, and lifestyle images
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── assets/        # Source assets
+│   ├── App.jsx        # Page content and interactions
+│   ├── App.css        # Responsive styles and animations
+│   └── main.jsx       # React entry point
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Customization
+
+Most of the visible content is defined directly in `src/App.jsx`:
+
+- Update `menuItems` to change menu products, prices, categories, and images.
+- Update text and links in the page sections to customize the brand story and contact details.
+- Replace images in `public/images/` and update their paths in `src/App.jsx`.
+- Adjust colors, typography, layouts, and animations in `src/App.css`.
+
+The newsletter currently validates and confirms signups in the browser only; it is not connected to an email or mailing-list service.
+
+## Production build
+
+```bash
+npm run build
+```
+
+Deploy the generated `dist/` directory to any static web host, such as Netlify, Vercel, Cloudflare Pages, or GitHub Pages.
