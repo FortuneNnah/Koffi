@@ -607,7 +607,7 @@ export default function KoffiApp() {
                         }}
                     >
                         <span className="brand-dot" aria-hidden="true" />
-                        <span className="brand-word">Koffi</span>
+                        <span className="brand-word">Kofffi</span>
                         <span className="brand-sub">ROASTERY</span>
                     </a>
 

@@ -98,7 +98,7 @@ body,
 }
 
 .brand-dot {
-    background: #2434d9;
+    background: #6f4e37;
     box-shadow: none;
 }
 
@@ -106,15 +106,15 @@ body,
 .btn-primary,
 .tray-trigger,
 .btn-quick-add {
-    background: #2434d9;
-    border-color: #2434d9;
+    background: #6f4e37;
+    border-color: #6f4e37;
     color: #fff;
 }
 
 .btn-primary:hover,
 .tray-trigger:hover,
 .btn-quick-add:hover {
-    background: #17229e;
+    background: #6f4e37;
 }
 
 .tray-badge.has-items {
@@ -133,7 +133,7 @@ body,
     font-size: clamp(3.2rem, 10vw, 8.5rem);
     font-weight: 800;
     line-height: .92;
-    color: #2434d9;
+    color: #6f4e37;
 }
 
 .hero-title span {
@@ -216,7 +216,7 @@ body,
 }
 
 .olive-story-section {
-    background: #2434d9;
+    background: #6f4e37;
 }
 
 .menu-section,
@@ -263,15 +263,7 @@ body,
     border-color: #e4e6f2;
 }
 
-.match-option-btn.is-selected,
-.choice-chip.is-selected,
-.slot-btn.is-selected,
-.filter-pill.is-active,
-.flight-select-card.is-selected {
-    background: #2434d9;
-    border-color: #2434d9;
-    color: #fff;
-}
+
 
 /* Menu: borderless tiles that cascade in when the filter changes */
 .menu-card {
@@ -329,7 +321,7 @@ body,
 }
 
 .newsletter-btn:hover {
-    background: #2434d9;
+    background: #6f4e37;
 }
 
 /* Motion */
