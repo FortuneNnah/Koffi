@@ -1,0 +1,412 @@
+/* =========================================================
+   Koffi redesign: cobalt enamel, butter yellow and white.
+   Import AFTER App.css so these rules win.
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap');
+
+body,
+.koffi-shell {
+    background: #fff;
+    color: #17120f;
+    font-family: 'Figtree', sans-serif;
+}
+
+.koffi-shell {
+    overflow-x: clip;
+}
+
+/* clip keeps the sticky header working */
+
+/* Type: one display face, one text face */
+.section-title,
+.story-title,
+.takeaway-title,
+.hero-title,
+.brand-word,
+.match-step-prompt,
+.match-drink-name,
+.menu-card-title,
+.form-heading,
+.flight-card-name,
+.story-stat-num,
+.modal-title,
+.drawer-title,
+.confirm-title,
+.footer-logo,
+.footer-watermark,
+.tray-item-head h4,
+.tray-empty h3,
+.ticket-name {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    letter-spacing: -0.025em;
+}
+
+.section-title,
+.story-title,
+.takeaway-title {
+    font-weight: 800;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    line-height: 1;
+}
+
+.mono-value,
+.match-price,
+.menu-card-price,
+.menu-card-origin,
+.match-drink-origin,
+.field-label,
+.option-label,
+.slot-btn,
+.roast-label,
+.footer-heading,
+.footer-bottom {
+    font-family: 'Figtree', sans-serif;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.eyebrow,
+.brand-sub,
+.match-step-tag {
+    display: none;
+}
+
+/* quieter headings */
+
+/* Floating pill header */
+.site-header,
+.site-header.is-scrolled {
+    top: 0;
+    padding-top: 10px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+}
+
+.header-inner {
+    background: rgba(255, 255, 255, .93);
+    border: 1px solid #e4e6f2;
+    border-radius: 999px;
+    padding: 0 14px 0 24px;
+    height: 64px;
+    transition: box-shadow .3s;
+}
+
+.is-scrolled .header-inner {
+    box-shadow: 0 14px 34px rgba(36, 52, 217, .14);
+}
+
+.brand-dot {
+    background: #2434d9;
+    box-shadow: none;
+}
+
+/* Buttons */
+.btn-primary,
+.tray-trigger,
+.btn-quick-add {
+    background: #2434d9;
+    border-color: #2434d9;
+    color: #fff;
+}
+
+.btn-primary:hover,
+.tray-trigger:hover,
+.btn-quick-add:hover {
+    background: #17229e;
+}
+
+.tray-badge.has-items {
+    background: #ffd84d;
+    color: #17120f;
+    animation: pop .4s ease;
+}
+
+/* Hero */
+.hero {
+    padding: 80px 20px 90px;
+    text-align: center;
+}
+
+.hero .hero-title {
+    font-size: clamp(3.2rem, 10vw, 8.5rem);
+    font-weight: 800;
+    line-height: .92;
+    color: #2434d9;
+}
+
+.hero-title span {
+    display: block;
+    animation: rise .8s cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.hero-title span+span {
+    animation-delay: .12s;
+    color: #17120f;
+}
+
+.hero .hero-lead {
+    margin: 26px auto 0;
+    max-width: 480px;
+    animation: rise .8s .25s both;
+}
+
+.hero .hero-cta-row {
+    justify-content: center;
+    animation: rise .8s .35s both;
+}
+
+/* Fan of cups: straightens and lifts on hover */
+.hero-fan {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 70px;
+}
+
+.fan-card {
+    width: min(340px, 32vw);
+    background: #fff;
+    padding: 10px 10px 14px;
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(23, 18, 15, .18);
+    transform: rotate(-7deg) translateY(20px);
+    transition: transform .4s cubic-bezier(.2, .8, .2, 1);
+    animation: rise .9s .45s both;
+}
+
+.fan-card:nth-child(2) {
+    transform: scale(1.08);
+    z-index: 2;
+    animation-delay: .55s;
+}
+
+.fan-card:nth-child(3) {
+    transform: rotate(7deg) translateY(20px);
+    animation-delay: .65s;
+}
+
+.fan-card:hover,
+.fan-card:focus-visible {
+    transform: translateY(-14px) scale(1.08);
+    z-index: 3;
+}
+
+.fan-media {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.fan-label {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 12px 6px 0;
+    font-size: .9rem;
+}
+
+/* Section colour blocks */
+.matchmaker-section,
+.flights-section {
+    background: #eceeff;
+}
+
+.olive-story-section {
+    background: #2434d9;
+}
+
+.menu-section,
+.takeaway-section {
+    background: #fff;
+}
+
+.takeaway-card {
+    background: #ffd84d;
+    color: #17120f;
+}
+
+.takeaway-text {
+    color: #3b3114;
+}
+
+.takeaway-card .perk-pill,
+.takeaway-card .btn-ghost-light {
+    color: #17120f;
+    border-color: #17120f;
+    background: transparent;
+}
+
+.takeaway-card .btn-cream {
+    background: #17120f;
+    color: #fff;
+    border-color: #17120f;
+}
+
+/* Controls and cards */
+.match-step-group,
+.match-result-card,
+.flights-form-panel,
+.flight-select-card {
+    background: #fff;
+    border-color: #e4e6f2;
+}
+
+.match-option-btn,
+.field-input,
+.choice-chip,
+.slot-btn {
+    background: #f5f6fc;
+    border-color: #e4e6f2;
+}
+
+.match-option-btn.is-selected,
+.choice-chip.is-selected,
+.slot-btn.is-selected,
+.filter-pill.is-active,
+.flight-select-card.is-selected {
+    background: #2434d9;
+    border-color: #2434d9;
+    color: #fff;
+}
+
+/* Menu: borderless tiles that cascade in when the filter changes */
+.menu-card {
+    border: 0;
+    background: #f5f6fc;
+    border-radius: 28px;
+    animation: rise .6s ease both;
+}
+
+.menu-card:nth-child(3n+2) {
+    animation-delay: .1s;
+}
+
+.menu-card:nth-child(3n) {
+    animation-delay: .2s;
+}
+
+.menu-card-media-wrap {
+    height: 300px;
+    margin: 10px 10px 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.menu-card-notes {
+    background: #fff;
+    color: #2434d9;
+}
+
+/* Drawer, modal and toast */
+.tray-drawer {
+    animation: slide-in .35s cubic-bezier(.2, .8, .2, 1);
+}
+
+.custom-modal {
+    animation: rise .35s ease;
+}
+
+.toast-notice {
+    animation: toast .35s ease;
+}
+
+/* Footer */
+.site-footer {
+    background: #17120f;
+}
+
+.footer-heading,
+.newsletter-btn:hover {
+    color: #ffd84d;
+}
+
+.newsletter-btn {
+    background: #ffd84d;
+}
+
+.newsletter-btn:hover {
+    background: #2434d9;
+}
+
+/* Motion */
+.reveal {
+    opacity: 0;
+    translate: 0 36px;
+    transition: opacity .7s ease, translate .7s cubic-bezier(.2, .8, .2, 1);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        translate: 0 30px;
+    }
+}
+
+@keyframes pop {
+    50% {
+        scale: 1.3;
+    }
+}
+
+@keyframes slide-in {
+    from {
+        translate: 100% 0;
+    }
+}
+
+@keyframes toast {
+    from {
+        opacity: 0;
+        translate: 0 20px;
+    }
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ffb000;
+    outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+    .hero {
+        padding-top: 48px;
+    }
+
+    .hero-fan {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        margin-top: 40px;
+    }
+
+    .fan-card,
+    .fan-card:nth-child(n) {
+        width: 100%;
+        max-width: 340px;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        translate: none;
+    }
+}
